@@ -1,0 +1,24 @@
+{
+  "1": {
+    "firstname": "Jim",
+    "lastname": "Smith",
+    "totalprice": 311,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2024-03-02",
+      "checkout": "2025-05-28"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "2": {
+    "firstname": "Jim",
+    "lastname": "Smith",
+    "totalprice": 311,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2024-03-02",
+      "checkout": "2025-05-28"
+    },
+    "additionalneeds": "Breakfast"
+  }
+}
